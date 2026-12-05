@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apex Motors India — precision performance and luxury.">
+  <title>APEX MOTORS INDIA | Precision Performance & Luxury</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">A</span><span>APEX <small>MOTORS INDIA</small></span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#models">Models</a><a href="#studio">Apex Studio</a><a href="#finance">EMI Calculator</a><a href="#engineering">Engineering</a>
+  </nav>
+  <button class="button button-light open-booking">Book Test Drive</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">2026 FLAGSHIP SERIES <span>•</span> INDIA EDITION</p>
+    <h1>ENGINEERED FOR<br><em>PURE ADRENALINE.</em></h1>
+    <p class="hero-copy">Experience track-bred aerodynamics, handcrafted carbon architecture, and twin-turbo hybrid dominance built for Indian expressways and circuits.</p>
+    <div class="hero-actions"><a class="button button-red" href="#studio">Build Your Apex</a><a class="text-link" href="#models">Explore Lineup ↗</a></div>
+    <div class="stats">
+      <div><strong>2.6s</strong><span>0–100 km/h</span></div>
+      <div><strong>840 <small>BHP</small></strong><span>Twin-Turbo V8 Hybrid</span></div>
+      <div><strong>342 <small>km/h</small></strong><span>Track Top Speed</span></div>
+    </div>
+  </div>
+  <div class="hero-image" role="img" aria-label="Luxury sports car on a dark road"></div>
+  <div class="vertical-label">PERFORMANCE WITHOUT COMPROMISE — 2026</div>
+</section>
+
+<section class="section lineup" id="models">
+  <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>THE 2026 <em>LINEUP</em></h2></div><p>Select a category to explore ex-showroom pricing and performance telemetry across India.</p></div>
+  <div class="filters" role="group" aria-label="Filter models">
+    <button class="filter active" data-filter="all">All Models</button><button class="filter" data-filter="sports">Sports</button><button class="filter" data-filter="electric">Electric</button><button class="filter" data-filter="suv">Luxury SUV</button>
+  </div>
+  <div class="model-grid">
+    <article class="model-card" data-category="sports"><div class="model-photo photo-one"></div><div class="model-info"><span>01 / SPORTS</span><h3>APEX GT-R CARBON</h3><p>840 BHP · 342 KM/H</p><strong>₹ 2.45 Cr</strong></div></article>
+    <article class="model-card" data-category="electric"><div class="model-photo photo-two"></div><div class="model-info"><span>02 / ELECTRIC</span><h3>APEX E-ONE</h3><p>620 BHP · 610 KM RANGE</p><strong>₹ 1.85 Cr</strong></div></article>
+    <article class="model-card" data-category="suv"><div class="model-photo photo-three"></div><div class="model-info"><span>03 / LUXURY SUV</span><h3>APEX TITAN X</h3><p>720 BHP · AWD</p><strong>₹ 2.10 Cr</strong></div></article>
+  </div>
+</section>
+
+<section class="section studio" id="studio">
+  <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>APEX STUDIO <em>CONFIGURATOR</em></h2></div><p>Personalize exterior paint finishes, forged alloy packages, and carbon aero kits in real time.</p></div>
+  <div class="studio-layout">
+    <div class="car-preview"><div class="preview-label">APEX GT-R CARBON <span>LIVE CONFIGURATION</span></div><img id="carImage" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Apex GT-R style sports car"></div>
+    <div class="config-panel">
+      <label for="paint">Exterior Paint Finish</label><select id="paint"><option value="Crimson Track Red">Crimson Track Red</option><option value="Obsidian Black">Obsidian Black</option><option value="Arctic Silver">Arctic Silver</option><option value="Racing Blue">Racing Blue</option></select>
+      <label for="wheels">Forged Wheel Package</label><select id="wheels"><option value="0">20&quot; Satin Black (+₹0)</option><option value="450000">21&quot; Carbon Center-Lock (+₹4.5L)</option></select>
+      <label for="aero">Interior &amp; Aero Package</label><select id="aero"><option value="0">Alcantara Sport (+₹0)</option><option value="650000">Full GT3 Carbon Wing (+₹6.5L)</option></select>
+      <div class="price-box"><span>ESTIMATED EX-SHOWROOM</span><strong id="buildPrice">₹ 2.45 Cr</strong></div>
+      <button class="button button-red full open-booking">Reserve Build</button>
+      <small class="muted">Ex-Showroom Mumbai / Delhi NCR indicative configuration.</small>
+    </div>
+  </div>
+</section>
+
+<section class="section finance" id="finance">
+  <div class="section-heading"><div><p class="eyebrow">OWN THE EXPERIENCE</p><h2>INDIA FINANCE &amp; <em>EMI PLANNER</em></h2></div><p>Calculate tailored monthly ownership plans with leading Indian automotive finance partners.</p></div>
+  <div class="finance-layout">
+    <div class="finance-controls">
+      <div class="field"><label for="vehiclePrice">Vehicle Ex-Showroom Price</label><output id="vehiclePriceOut">₹ 1,50,00,000</output><input id="vehiclePrice" type="range" min="5000000" max="30000000" step="500000" value="15000000"></div>
+      <div class="field"><label for="downPayment">Down Payment <span id="downPct">20%</span></label><output id="downOut">₹ 30,00,000</output><input id="downPayment" type="range" min="20" max="70" value="20"></div>
+      <div class="field"><label for="tenure">Loan Tenure</label><output id="tenureOut">5 Years (60 Months)</output><input id="tenure" type="range" min="1" max="7" value="5"></div>
+      <div class="field"><label for="rate">Interest Rate (p.a.)</label><output id="rateOut">8.75%</output><input id="rate" type="range" min="6" max="15" step=".25" value="8.75"></div>
+    </div>
+    <div class="emi-result"><p class="eyebrow">ESTIMATED MONTHLY EMI</p><strong id="emi">₹ 2,47,647</strong><div class="result-row"><span>Principal Loan Amount</span><b id="principal">₹ 1,20,00,000</b></div><div class="result-row"><span>Total Interest Payable</span><b id="interest">₹ 28,58,820</b></div><button class="button button-red full open-booking">Request Callback</button><small class="muted">Illustrative estimate only. Actual rates and terms depend on lender approval.</small></div>
+  </div>
+</section>
+
+<section class="engineering" id="engineering"><p class="eyebrow">BUILT BEYOND LIMITS</p><h2>PRECISION IS OUR <em>PHILOSOPHY.</em></h2><p>Every curve, component, and combustion cycle is engineered to deliver an uncompromising driving experience.</p></section>
+</main>
+
+<footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>APEX <small>MOTORS INDIA</small></span></a><p>Showrooms: Mumbai • Delhi NCR • Bengaluru • Ahmedabad • Hyderabad • Pune</p><span>© 2026 Apex Motors. All specifications and ex-showroom prices are indicative.</span></footer>
+
+<div class="modal" id="bookingModal" aria-hidden="true"><div class="modal-card"><button class="close-modal" aria-label="Close">×</button><p class="eyebrow">APEX CONCIERGE</p><h2>BOOK VIP TEST DRIVE</h2><p>Our Concierge team will arrange a doorstep or circuit experience.</p><form id="bookingForm"><label>Selected Model<input name="model" value="APEX GT-R CARBON" required></label><label>Full Name<input name="name" placeholder="e.g. Aarav Sharma" required></label><label>Mobile Number (+91)<input name="phone" inputmode="numeric" pattern="[0-9]{10}" placeholder="9876543210" required></label><label>Preferred City<select name="city" required><option value="">Select city</option><option>Mumbai</option><option>Delhi NCR</option><option>Bengaluru</option><option>Ahmedabad</option><option>Hyderabad</option><option>Pune</option></select></label><button class="button button-red full" type="submit">Confirm Appointment</button></form></div></div>
+<div class="modal" id="successModal" aria-hidden="true"><div class="modal-card success-card"><p class="eyebrow">THANK YOU</p><h2>REQUEST RECEIVED</h2><p>Your request has been saved in this browser demo. Our Performance Specialist would contact you after a real booking backend is connected.</p><button class="button button-red full" id="doneBtn">Done</button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
